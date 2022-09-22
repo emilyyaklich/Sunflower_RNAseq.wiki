@@ -11,3 +11,5 @@ Download sunflower genome data from [https://www.heliagene.org/ICSG/](https://ww
 * _H. annus_: ```${sunflower_data}/genomes/H_annus/```
 
 # Quality Assessment
+
+Ran out of memory with 1GB (slurm-14110929.out)

@@ -1,0 +1,15 @@
+# Download data and organize repository
+
+Forked and cloned the Sunflower_RNAseq repository to: ```/home/ely67071/```
+
+Main directory where analysis will be stored: ```${sunflower_data} = /scratch/ely67071/sunflower_data/```
+* Raw RNA seq data copied to: ```${sunflower_data}/raw_rna_seq/```
+
+Download sunflower genome data from [https://www.heliagene.org/ICSG/](https://www.heliagene.org/ICSG/) (requires login info):
+* Ha412HOv2.0-20181130: ```${sunflower_data}/genomes/Ha412HOv2.0-20181130/```
+* _H. argophyllus_: ```${sunflower_data}/genomes/H_argophyllus/```
+* _H. annus_: ```${sunflower_data}/genomes/H_annus/```
+
+# Quality Assessment
+
+

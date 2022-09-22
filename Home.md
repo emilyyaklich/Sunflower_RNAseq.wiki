@@ -1,1 +1,1 @@
-Welcome to the Sunflower_RNAseq wiki!
+My workflow going through the Sunflower_RNAseq wiki!

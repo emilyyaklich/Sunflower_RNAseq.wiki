@@ -12,4 +12,4 @@ Download sunflower genome data from [https://www.heliagene.org/ICSG/](https://ww
 
 # Quality Assessment
 
-Ran out of memory with 1GB (slurm-14110929.out) on first subdirectory in Plate1/ 
+Ran out of memory with 1GB (slurm-14110929.out) - switch to 5GB and only 55% of memory was utilized during the job...3GB is probably enough.

@@ -12,10 +12,12 @@ Download sunflower genome data from [https://www.heliagene.org/ICSG/](https://ww
 
 # Quality Assessment
 
-Ran out of memory with 1GB (slurm-14110929.out) - switch to 5GB and only 55% of memory was utilized during the job...3GB is probably enough.
+Troubleshooting  
+* Ran out of memory with 1GB (slurm-14110929.out) - switch to 5GB and only 55% of memory was utilized during the job...3GB is probably enough.
 
 # Adapter Trimming
 
-Troubleshooting
-*Mail flags in AT_BATCH (Config) don't seem to be working...tried a few different things (rearranging order, putting directly into the Sunflower_RNAseq.sh script, for example), not sure if it is due to using an array?
-*Ran out of memory for some jobs with 10GB, switched to 15GB
+Troubleshooting  
+* Mail flags in AT_BATCH (Config) don't seem to be working...tried a few different things (rearranging order, putting directly into the Sunflower_RNAseq.sh script, for example), not sure if it is due to using an array?
+    - Verified that all jobs ran correctly using ```sacct-gacrc``` instead of filtering email output for this step
+* Ran out of memory for some jobs with 10GB, switched to 13GB for all jobs

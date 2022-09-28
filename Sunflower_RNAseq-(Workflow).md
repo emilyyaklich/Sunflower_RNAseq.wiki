@@ -16,5 +16,6 @@ Ran out of memory with 1GB (slurm-14110929.out) - switch to 5GB and only 55% of 
 
 # Adapter Trimming
 
-Not receiving emails for any of the job information...tried a few different things, not sure if it is due to using an array?
-Ran out of memory for some jobs with 10GB, switched to 15GB
+Troubleshooting
+*Mail flags in AT_BATCH (Config) don't seem to be working...tried a few different things (rearranging order, putting directly into the Sunflower_RNAseq.sh script, for example), not sure if it is due to using an array?
+*Ran out of memory for some jobs with 10GB, switched to 15GB

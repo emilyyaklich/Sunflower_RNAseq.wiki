@@ -4,6 +4,7 @@ Forked and cloned the Sunflower_RNAseq repository to: ```/home/ely67071/```
 
 Main directory where analysis will be stored: ```${sunflower_data} = /scratch/ely67071/sunflower_data/```
 * Raw RNA seq data copied to: ```${sunflower_data}/raw_rna_seq/```
+  - The ```raw_rna_seq``` is divided up into 3 subdirectories, each containing 4 runs. Each run contains ~384 paired end sequences.
 
 Download sunflower genome data from [https://www.heliagene.org/ICSG/](https://www.heliagene.org/ICSG/) (requires login info):
 * Ha412HOv2.0-20181130: ```${sunflower_data}/genomes/Ha412HOv2.0-20181130/```
@@ -11,13 +12,16 @@ Download sunflower genome data from [https://www.heliagene.org/ICSG/](https://ww
 * _H. annus_: ```${sunflower_data}/genomes/H_annus/```
 
 # Quality Assessment
-
+Results located: ```${sunflower_data}/rna_fastqc/rna_fastqc_pre_adapter_trimming/```
+* Directory structure is the same as in ```raw_rna_seq```: 3 subdirectories, 4 runs per subdirectory...etc.
 Troubleshooting  
 * Ran out of memory with 1GB (slurm-14110929.out) - switch to 5GB and only 55% of memory was utilized during the job...3GB is probably enough.
 
 # Adapter Trimming
 
 Troubleshooting  
-* Mail flags in AT_BATCH (Config) don't seem to be working...tried a few different things (rearranging order, putting directly into the Sunflower_RNAseq.sh script, for example), not sure if it is due to using an array?
-    - Verified that all jobs ran correctly using ```sacct-gacrc``` instead of filtering email output for this step
+* Email notification (--mail-user + --mail-type) is not supported by array jobs in Slurm
+    - My workaround for this: was to add a line to ```Trimm.sh``` which will output each slurm JOBID in the array to a text file (defined in Config)
+    - After all the adapter trimming jobs have finished running the user can run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was run and make note if any codes are non-zero
+    - This workaround is less ideal compared to email notification as the ```grab_exit_codes.sh``` can only be run after the jobs have completed, but it provides a consistent way to keep track of jobs that may have failed. 
 * Ran out of memory for some jobs with 10GB, switched to 13GB for all jobs

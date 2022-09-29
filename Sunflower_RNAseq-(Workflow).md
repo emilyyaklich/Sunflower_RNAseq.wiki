@@ -13,7 +13,8 @@ Download sunflower genome data from [https://www.heliagene.org/ICSG/](https://ww
 
 # Quality Assessment
 Results located: ```${sunflower_data}/rna_fastqc/rna_fastqc_pre_adapter_trimming/```
-* Directory structure is the same as in ```raw_rna_seq```: 3 subdirectories, 4 runs per subdirectory...etc. 
+* Directory structure is the same as in ```raw_rna_seq```: 3 subdirectories, 4 runs per subdirectory...etc.  
+
 Troubleshooting  
 * Ran out of memory with 1GB (slurm-14110929.out) - switch to 5GB and only 55% of memory was utilized during the job...3GB is probably enough.
 

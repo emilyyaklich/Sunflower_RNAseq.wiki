@@ -25,3 +25,6 @@ Troubleshooting
     - My workaround for this was to add a line to ```Trimm.sh``` which will output each slurm JOBID in the array to a text file (defined in Config)
     - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was run and make note if any codes are non-zero
 * Ran out of memory for some jobs with 10GB, switched to 13GB for all jobs
+
+# Genome Index
+I indexed all 3 genomes downloaded. H_argophyllus ran out of memory with 50GB, so changed to 80GB and ran it.

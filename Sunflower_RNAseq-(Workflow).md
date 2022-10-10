@@ -23,7 +23,7 @@ Troubleshooting
 Troubleshooting  
 * Email notification (--mail-user + --mail-type) is not supported by array jobs in Slurm
     - My workaround for this was to add a line to ```Trimm.sh``` which will output each slurm JOBID in the array to a text file (defined in Config)
-    - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was run and make note if any codes are non-zero
+    - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was run and make note if any codes are non-zero in a separate text file
 * Ran out of memory for some jobs with 10GB, switched to 13GB for all jobs
 
 # 3. Genome Index
@@ -44,4 +44,4 @@ Indexed genomes are located: ```/scratch/ely67071/sunflower_data/genomes/genome_
 Troubleshooting (4a + 4c)
 * Email notification (--mail-user + --mail-type) is not supported by array jobs in Slurm
     - My workaround for this was to add a line to ```Read_Mapping.sh``` which will output each slurm JOBID in the array to a text file (defined in Config)
-    - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was
+    - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was run and make note if any codes are non-zero in a separate text file

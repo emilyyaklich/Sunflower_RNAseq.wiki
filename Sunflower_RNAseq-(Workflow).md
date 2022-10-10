@@ -35,12 +35,13 @@ Indexed genomes are located: ```/scratch/ely67071/sunflower_data/genomes/genome_
 # 4. Read Mapping
 ## 4a. Collect junctions 
 * All junction novel splice junction files located: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data/```
-Troubleshooting  
-* Email notification (--mail-user + --mail-type) is not supported by array jobs in Slurm
-    - My workaround for this was to add a line to ```Read_Mapping.sh``` which will output each slurm JOBID in the array to a text file (defined in Config)
-    - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was
 ## 4b. Filter junctions: 
 * File containing all of the novel splice junctions for all of the runs: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data/ha412__SJ.filtered.tab```
 * I also copied it over to ```/project2/jmblab/yaklich_rotation/``` just in case the scratch folders are cleared out.
 ## 4c. Read Mapping/Quantification
 * The read mapping + quantification steps are combined into one step. This is because for each sample we just want to obtain read counts for each gene. We are using the STAR parameter ```--quantMode GeneCounts``` to output this data, which does this simultaneously as read mapping is performed. The gene count results expected from STAR's GeneCounts will be the same as if performed using htseq (a common RNA quantification software). We are using this method instead of RSEM as we are mapping samples of 3 different species of sunflower (2 wild and 1 cultivated) all to the same Ha412 cultivated genome and RSEM takes quality of mapping into account which is not something we want to have in this specific case. 
+
+Troubleshooting (4a + 4c)
+* Email notification (--mail-user + --mail-type) is not supported by array jobs in Slurm
+    - My workaround for this was to add a line to ```Read_Mapping.sh``` which will output each slurm JOBID in the array to a text file (defined in Config)
+    - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was

@@ -33,7 +33,7 @@ Indexed genomes are located: ```/scratch/ely67071/sunflower_data/genomes/genome_
 
 
 # Read Mapping
-# # Collect junctions 
+## Collect junctions 
 * All junction novel splice junction files located: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data```
-# # Filter junctions: 
+## Filter junctions: 
 * File containing all of the novel splice junctions for all of the runs: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data/filename....```

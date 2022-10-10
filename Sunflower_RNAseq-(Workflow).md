@@ -35,6 +35,10 @@ Indexed genomes are located: ```/scratch/ely67071/sunflower_data/genomes/genome_
 # 4. Read Mapping
 ## 4a. Collect junctions 
 * All junction novel splice junction files located: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data/```
+Troubleshooting  
+* Email notification (--mail-user + --mail-type) is not supported by array jobs in Slurm
+    - My workaround for this was to add a line to ```Read_Mapping.sh``` which will output each slurm JOBID in the array to a text file (defined in Config)
+    - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was
 ## 4b. Filter junctions: 
 * File containing all of the novel splice junctions for all of the runs: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data/ha412__SJ.filtered.tab```
 * I also copied it over to ```/project2/jmblab/yaklich_rotation/``` just in case the scratch folders are cleared out.

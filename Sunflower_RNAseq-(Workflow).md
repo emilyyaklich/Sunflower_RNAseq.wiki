@@ -29,7 +29,11 @@ Troubleshooting
 # Genome Index
 I indexed all 3 genomes downloaded. H_argophyllus ran out of memory with 50GB, so changed to 80GB and ran it.
 Indexed genomes are located: ```/scratch/ely67071/sunflower_data/genomes/genome_indicies/``` 
-* I also copied them over to /project2/jmblab/yaklich_rotation/genomes/ just in case the scratch folders are cleared out. 
+* I also copied them over to ```/project2/jmblab/yaklich_rotation/genomes/``` just in case the scratch folders are cleared out. 
 
 
 # Read Mapping
+# # Collect junctions 
+* All junction novel splice junction files located: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data```
+# # Filter junctions: 
+* File containing all of the novel splice junctions for all of the runs: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data/filename....```

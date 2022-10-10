@@ -29,7 +29,7 @@ Troubleshooting
 # Genome Index
 I indexed all 3 genomes downloaded. H_argophyllus ran out of memory with 50GB, so changed to 80GB and ran it.
 Indexed genomes are located: ```/scratch/ely67071/sunflower_data/genomes/genome_indicies/``` 
-* I also copied them over to ```/project2/jmblab/yaklich_rotation/genomes/``` just in case the scratch folders are cleared out. 
+* I also copied them over to ```/project2/jmblab/yaklich_rotation/genome_indices/``` just in case the scratch folders are cleared out. 
 
 
 # Read Mapping

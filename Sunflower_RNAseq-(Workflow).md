@@ -50,4 +50,5 @@ Troubleshooting (4a + 4c)
 cp all output files from ```--quantMode GeneCounts``` into one directory: ```/scratch/ely67071/sunflower_data/gene_count_data/```
 * output file has the format of ${sample_id}ReadsPerGene.out.tab
 * there are 4752 GeneCount files (totaling 11GB)   
+
 Then run the ```prepare_edgeR_input.sh``` script which will put the GeneCount files into a format that can be read in using edgeR. The file format needs to be changed as the GeneCounts output has 4 columns: 1-GeneID, 2-unstranded counts, 3-forward strand counts, and 4-reverse strand counts. EdgeR can only read in files with 2 columns (GeneID and one count column). The ```prepare_edgeR_input.sh``` extracts the first and fourth columns from the files.  

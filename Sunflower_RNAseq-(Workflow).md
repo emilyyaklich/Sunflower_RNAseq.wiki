@@ -37,6 +37,8 @@ Indexed genomes are located: ```/scratch/ely67071/sunflower_data/genomes/genome_
 ## 4b. Filter junctions: 
 * File containing all of the novel splice junctions for all of the runs: ```/scratch/ely67071/sunflower_data/STAR_output/junction_data/ha412__SJ.filtered.tab```
 ## 4c. Read Mapping/Quantification
+Results located: ```${sunflower_data}/STAR_output/```
+* Directory structure is the same as in ```raw_rna_seq```: 3 subdirectories, 4 runs per subdirectory...etc.
 * The read mapping + quantification steps are combined into one step. This is because for each sample we just want to obtain read counts for each gene. We are using the STAR parameter ```--quantMode GeneCounts``` to output this data, which does this simultaneously as read mapping is performed. The gene count results expected from STAR's GeneCounts will be the same as if performed using htseq (a common RNA quantification software). We are using this method instead of RSEM as we are mapping samples of 3 different species of sunflower (2 wild and 1 cultivated) all to the same Ha412 cultivated genome and RSEM takes quality of mapping into account which is not something we want to have in this specific case. 
 
 Troubleshooting (4a + 4c)

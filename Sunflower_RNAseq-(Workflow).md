@@ -47,7 +47,7 @@ Troubleshooting (4a + 4c)
     - After all the adapter trimming jobs have finished running, run ```grab_exit_codes.sh``` which will extract the Exit Code for each job that was run and make note if any codes are non-zero in a separate text file
 
 # 5. Prepare data matrix for DGE analysis
-cp all output files from ```--quantMode GeneCounts``` into one directory: ```/scratch/ely67071/sunflower_data/gene_count_data/```
+cp all output files from GeneCounts located in ```{sunflower_data}/STAR_output/``` into one directory: ```/scratch/ely67071/sunflower_data/gene_count_data/```
 * output file has the format of ${sample_id}ReadsPerGene.out.tab
 * there are 4572 GeneCount files (totaling 9.5GB)   
 

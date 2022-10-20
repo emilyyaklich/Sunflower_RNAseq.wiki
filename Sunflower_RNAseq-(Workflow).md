@@ -52,3 +52,12 @@ cp all output files from GeneCounts located in ```{sunflower_data}/STAR_output/`
 * there are 4572 GeneCount files (totaling 9.5GB)   
 
 Then run the ```prepare_edgeR_input.sh``` script which will put the GeneCount files into a format that can be read in using edgeR. The file format needs to be changed as the GeneCounts output has 4 columns: 1-GeneID, 2-unstranded counts, 3-forward strand counts, and 4-reverse strand counts. EdgeR can only read in files with 2 columns (GeneID and one count column). The ```prepare_edgeR_input.sh``` extracts the first and fourth columns from the files (the data we are using is reverse-stranded).  
+
+
+The below steps outline the analysis that I completed after using the pipeline...but just storing the workflow here for now.
+
+# 6. Read data into EdgeR and collapse replicates
+Scripts mentioned below are located in: ```/home/ely67071/``` but data is output to ```{sunflower_data}```
+I wrote a wrapper script ```run_load_GC_data_and_sum_reps.sh``` which will submit the R script ```load_GC_data_and_sum_reps.R```. The R script needs a job with around 100GB of memory to run, so easier to run it on the cluster. The output is a DGElist containing the count data with replicates collapsed: ```summed_reps_all.Rdata```
+
+# 7. Normalize....

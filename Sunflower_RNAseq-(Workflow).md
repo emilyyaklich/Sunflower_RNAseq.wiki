@@ -57,7 +57,8 @@ Then run the ```prepare_edgeR_input.sh``` script which will put the GeneCount fi
 The below steps outline the analysis that I completed after using the pipeline...but just storing the workflow here for now.
 
 # 6. Read data into EdgeR and collapse replicates
-Scripts mentioned below are located in: ```/home/ely67071/``` but data is output to ```{sunflower_data}```
+Scripts mentioned below are located in: ```/home/ely67071/``` but data is output to ```{sunflower_data}```   
+ 
 I wrote a wrapper script ```run_load_GC_data_and_sum_reps.sh``` which will submit the R script ```load_GC_data_and_sum_reps.R```. The R script needs a job with around 100GB of memory to run, so easier to run it on the cluster. The output is a DGElist containing the count data with replicates collapsed: ```summed_reps_all.Rdata```
 
 # 7. Normalize....

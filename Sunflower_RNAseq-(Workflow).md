@@ -61,5 +61,9 @@ Scripts mentioned below are located in: ```/home/ely67071/``` but data is output
  
 I wrote a wrapper script ```run_load_GC_data_and_sum_reps.sh``` which will submit the R script ```load_GC_data_and_sum_reps.R```. The R script needs a job with around 100GB of memory to run, so easier to run it on the cluster. The output is a DGElist containing the count data with replicates collapsed: ```summed_reps_all.Rdata```
 
-# 7. Normalize....
-```ID_key.xlsx``` contains metadata...need this file. Located in ```/home/ely67071/```
+# 7. Normalize/pre-filter/plot MDS
+```plot_MDS.R``` will take the data matrix created in step 6, filter and normalize the data in EdgeR (TMM method). A MDS plot will then be generated of the data colored by Type (RHA, HA, Hybrid, Wild Ann, or Wild Arg). This plot can be used in order filter the data for QC (mislabeled/outlier/etc.). This step is performed using the EdgeR program.
+*```ID_key.xlsx``` contains metadata...need this file. Located in ```/home/ely67071/```
+
+# 8. Run the DGE analysis
+```run_DGE.R``` will run the differential expression analysis using DESeq2. It is important to note that the DGElist matrix generated in step 6 (using EdgeR) is converted to the DESeqDataSet matrix in order to run the analysis in DESeq2. I chose to use DESeq2 for this analysis as the documentation is clearer for how to make the analysis contrasts. In the future, I would like to use either DESeq2 or EdgeR for the entire analysis, but I need to spend more time into looking into the setup of EdgeR contrasts, which I did not have time for at the moment. 

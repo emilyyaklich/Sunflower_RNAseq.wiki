@@ -70,4 +70,4 @@ I wrote a wrapper script ```run_load_GC_data_and_sum_reps.sh``` which will submi
 ```run_DGE.R``` will run the differential expression analysis using DESeq2. It is important to note that the DGElist matrix generated in step 6 (using EdgeR) is converted to the DESeqDataSet matrix in order to run the analysis in DESeq2. I chose to use DESeq2 for this analysis as the documentation is clearer for how to make the analysis contrasts. In the future, I would like to use either DESeq2 or EdgeR for the entire analysis, but I need to spend more time into looking into the setup of EdgeR contrasts, which I did not have time for at the moment. 
 * Hybrids are removed from the analysis
 * The following samples were removed based on the MDS plot generated in step 7:
-- asdfadsf
+    - test

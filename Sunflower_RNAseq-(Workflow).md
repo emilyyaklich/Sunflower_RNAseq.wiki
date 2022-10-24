@@ -79,4 +79,5 @@ I wrote a wrapper script ```run_load_GC_data_and_sum_reps.sh``` which will submi
     - 294
     - 157   
 
-The above list can change in the future, just based on initial MDS plot. 
+The above list can change in the future, just based on initial MDS plot.   
+   Output results are in ```DESeq_dataset_dds.RData```

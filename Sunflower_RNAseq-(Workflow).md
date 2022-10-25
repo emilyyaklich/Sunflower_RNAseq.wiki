@@ -57,7 +57,7 @@ Then run the ```prepare_edgeR_input.sh``` script which will put the GeneCount fi
 The below steps outline the analysis that I completed after using the pipeline...but just storing the workflow here for now.
 
 # 6. Read data into EdgeR and collapse replicates
-Scripts mentioned below are located in: ```/home/ely67071/sunflower_stress_analysis/```    
+Scripts mentioned below are located in: ```{sunflower_analysis}/home/ely67071/sunflower_stress_analysis/```    
  
 I wrote a wrapper script ```run_load_GC_data_and_sum_reps.sh``` which will submit the R script ```load_GC_data_and_sum_reps.R```. The R script needs a job with around 100GB of memory to run, so easier to run it on the cluster. The output is a DGElist containing the count data with replicates collapsed: ```summed_reps_all.Rdata```
 
@@ -81,7 +81,19 @@ I wrote a wrapper script ```run_load_GC_data_and_sum_reps.sh``` which will submi
 
 The above list can change in the future, just based on initial MDS plot.   
    Output results are in ```DESeq_dataset_results.RData```
+Individual csv files are output depending on the contrasts being made.
+### Model 1: ~0+Type+Treatment
+* ```{sunflower_analysis}/species/``` contains the csv files where DGE is being compared overall between all 3 species (Cult, WildArg, WildAnn)
+* ```{sunflower_analysis}/treatments/``` contains the csv files where DGE is being compared overall between all 3 treatments (LowNut, HighSalt, combo)
+
+### Model 2: ~0+Group
+Where group could be 1 of 12 levels: {species}Control, {species}Combo, {species}HighSalt, {species}LowNut and {species}=Cult, WildAnn, or WildArg
+* ```{sunflower_analysis}/species_v_treatment/salt/``` contains the csv files where DGE is being compared between salt and control for all 3 species
+* ```{sunflower_analysis}/species_v_treatment/lownut/``` contains the csv files where DGE is being compared between lownut and control for all 3 species
+* ```{sunflower_analysis}/species_v_treatment/combo/``` contains the csv files where DGE is being compared between combo and control for all 3 species
 
 # 9. Analyze DGE analysis
 * need [Functions.R](https://github.com/EDitt/SaltxNut/blob/master/Functions.R) written by ED   
-Run ```analyze_DGE.R``` which will take the output from the abo
+Run ```analyze_DGE.R``` which will take the output from step 8 and compare lists of DE genes and create an upset plot for each directory outlined above.
+
+1. Overall DE between three different species (all treatment groups)

@@ -83,4 +83,5 @@ The above list can change in the future, just based on initial MDS plot.
    Output results are in ```DESeq_dataset_results.RData```
 
 # 9. Analyze DGE analysis
-* need ```[Functions.R](https://github.com/EDitt/SaltxNut/blob/master/Functions.R)``` written by ED 
+* need [Functions.R](https://github.com/EDitt/SaltxNut/blob/master/Functions.R) written by ED   
+Run ```analyze_DGE.R``` which will take the output from the abo

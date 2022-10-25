@@ -96,4 +96,29 @@ Where group could be 1 of 12 levels: {species}Control, {species}Combo, {species}
 * need [Functions.R](https://github.com/EDitt/SaltxNut/blob/master/Functions.R) written by ED   
 Run ```analyze_DGE.R``` which will take the output from step 8 and compare lists of DE genes and create an upset plot for each directory outlined above.
 
-1. Overall DE between three different species (all treatment groups)
+### 1. Overall DGE between three different species (all treatment groups included)
+Based on Model 1
+
+![species](https://user-images.githubusercontent.com/44010226/197868464-0078ccca-c990-44fe-9425-d2e696728fff.png)
+
+### 2. Overall DGE between three different treatments (all species included)
+Based on Model 1
+
+![treatment](https://user-images.githubusercontent.com/44010226/197868614-65ac6623-92b0-468d-b225-1e0fd6475c73.png)
+
+### 3. DGE between control and salt treatment for each species
+Based on Model 2
+
+![species_v_salt](https://user-images.githubusercontent.com/44010226/197868759-64995d26-a9d0-4788-940f-a3eb4042adab.png)
+
+### 4. DGE between control and low nutrient treatment for each species
+Based on Model 2
+
+![species_v_lownut](https://user-images.githubusercontent.com/44010226/197868930-bb34c9ac-8456-4abf-82ef-9de354192777.png)
+
+### 5. DGE between control and combo treatment for each species
+Based on Model 2
+
+![species_v_combo](https://user-images.githubusercontent.com/44010226/197869004-ca1b6312-df98-4b12-add8-b9ee594c3272.png)
+
+
